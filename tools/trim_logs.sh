@@ -109,7 +109,7 @@ for f in "${files[@]}"; do
 done
 
 # --- 2) potong yang gede ---
-for f in "${alive[@]}"; do
+for f in ${alive[@]+"${alive[@]}"}; do
   [[ -f "$f" ]] || continue
   szk=$(du -k "$f" 2>/dev/null | cut -f1); szk=${szk:-0}
   maxk=$((TRIM_MAX_FILE_MB * 1024))
@@ -135,7 +135,7 @@ if (( totalk > capk )); then
 fi
 while (( totalk > capk )); do
   victim=""; oldest=0
-  for f in "${alive[@]}"; do
+  for f in ${alive[@]+"${alive[@]}"}; do
     [[ -f "$f" ]] || continue
     m=$(stat -f %m "$f" 2>/dev/null) || continue
     if (( oldest == 0 || m < oldest )); then oldest=$m; victim="$f"; fi
@@ -143,16 +143,16 @@ while (( totalk > capk )); do
   [[ -z "$victim" ]] && { act "nggak ada kandidat lagi; stop di total ${totalk}KB"; break; }
   if is_busy "$victim"; then
     act "SKIP (dipakai proses): $victim"
-    rest=(); for f in "${alive[@]}"; do [[ "$f" != "$victim" ]] && rest+=("$f"); done
-    alive=("${rest[@]}")
+    rest=(); for f in ${alive[@]+"${alive[@]}"}; do [[ "$f" != "$victim" ]] && rest+=("$f"); done
+    alive=${rest[@]+"${rest[@]}"}
     continue
   fi
   szk=$(du -k "$victim" 2>/dev/null | cut -f1); szk=${szk:-0}
   freed=$((freed + szk)); deleted=$((deleted + 1))
   act "hapus (cap total): $victim"
   [[ $DRY -eq 0 ]] && rm -f "$victim"
-  rest=(); for f in "${alive[@]}"; do [[ "$f" != "$victim" ]] && rest+=("$f"); done
-  alive=("${rest[@]}")
+  rest=(); for f in ${alive[@]+"${alive[@]}"}; do [[ "$f" != "$victim" ]] && rest+=("$f"); done
+  alive=${rest[@]+"${rest[@]}"}
   totalk=$(du -sk "$LOG_DIR" 2>/dev/null | cut -f1); totalk=${totalk:-0}
 done
 
