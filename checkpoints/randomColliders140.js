@@ -2604,6 +2604,7 @@ let randomColliders140 = [
   {presentage: "92.81816697", hex: "0xfa41291cc8a767fd2e2d53ba0030405370f"},
   {presentage: "92.83293997", hex: "0xfa442fa4a2251d34b2fedf326ed6e71bc73"},
   {presentage: "92.87460626", hex: "0xfa4cb8281c7624c1cdb7a5c090cbb71a804"},
+  {presentage: "92.89000000", hex: "0xfa4fdf3b645a1cac083126e978d4fdf3b63"},
   {presentage: "92.97291128", hex: "0xfa60da2bc1352537025be10d87b92d99d25"},
   {presentage: "92.98645975", hex: "0xfa63a0803da8013b69629a290b920479e23"},
   {presentage: "93.05924232", hex: "0xfa7288675bf38a95898365bf664ba838dd7"},
