@@ -360,6 +360,7 @@ let randomColliders145 = [
   {presentage: "11.57556167", hex: "0x1645f7c2d49a5959a3e56be2cead26de1dff8"},
   {presentage: "11.61982689", hex: "0x164736de048cea7a2aeb1a7da037f010b1998"},
   {presentage: "11.63285001", hex: "0x164794c01abe9b7c5fdc656f662c694668e5b"},
+  {presentage: "11.64000000", hex: "0x1647c84b5dcc63f141205bc01a36e2eb1c432"},
   {presentage: "11.65465519", hex: "0x164831f16d97bd5e6056ae97c06c0f74717ee"},
   {presentage: "11.68000000", hex: "0x1648e8a71de69ad42c3c9eecbfb15b573eab3"},
   {presentage: "11.75876488", hex: "0x164b2077361ad8c432e78c555e376017009d6"},
