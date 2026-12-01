@@ -644,6 +644,7 @@ let randomColliders150 = [
   {presentage: "22.30454479", hex: "0x283eca2e670f916a0b91a28d04cc1cc291312b"},
   {presentage: "22.35071723", hex: "0x284219730099262df167d2455e634a98a3a718"},
   {presentage: "22.35878539", hex: "0x2842ad8027eee19391137989a2b94f82cf46b2"},
+  {presentage: "22.36000000", hex: "0x2842c3c9eecbfb15b573eab367a0f9096bb98c"},
   {presentage: "22.40494225", hex: "0x2845fc7b911aeff0685d6185002f7ac1e81755"},
   {presentage: "22.40667276", hex: "0x28461c3cd895b14150e43b56d7cde8c8da3895"},
   {presentage: "22.46659752", hex: "0x284a67dca038f6eace2cadb9e056af73a76add"},
