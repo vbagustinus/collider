@@ -1959,6 +1959,7 @@ let randomColliders145 = [
   {presentage: "70.47107622", hex: "0x1cc0772b6cabaa065c0c30c0054bebd225c60"},
   {presentage: "70.49230961", hex: "0x1cc1103d8363e53c363a6f54b10e28ad605a5"},
   {presentage: "70.50179494", hex: "0x1cc1549ea16d01f3e690440fb748a53710f62"},
+  {presentage: "70.57000000", hex: "0x1cc3404ea4a8c154c985f06f694467381d7db"},
   {presentage: "70.58624555", hex: "0x1cc3b56bb4507687683616b4c4baa6fcd0edd"},
   {presentage: "70.61601887", hex: "0x1cc48c0e2e3d9668ab9dcf9f9525237794bc2"},
   {presentage: "70.63034009", hex: "0x1cc4f34be71c1ee8a524d009914ffe57fab6e"},
