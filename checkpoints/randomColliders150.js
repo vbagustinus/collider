@@ -8,6 +8,7 @@ let randomColliders150 = [
   {presentage: "0.12358989", hex: "0x2208dbe265fc8e4f7153eb94ad0380537c9dc3"},
   {presentage: "0.16830954", hex: "0x220c107e5792c6be2b4e81501e3bda6aa7e623"},
   {presentage: "0.19824534", hex: "0x220e35d15e8712e709fb30ac530145299ec29f"},
+  {presentage: "0.22000000", hex: "0x220fc504816f0068db8bac710cb295e9e1b089"},
   {presentage: "0.24153531", hex: "0x221150313809c64d37de6c1b2c0c6a9ff09b95"},
   {presentage: "0.26283681", hex: "0x2212d71394e0b6df5bb7e51dcc4fc18cbc6150"},
   {presentage: "0.29144034", hex: "0x2214e3f41c213cc95b948074117157e1316b84"},
