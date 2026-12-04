@@ -1971,6 +1971,7 @@ let randomColliders140 = [
   {presentage: "66.93135847", hex: "0xe58b8ace9466ee905ac562391ef450b919c"},
   {presentage: "66.99021191", hex: "0xe597986c1472a027f589d1c7d5b97cdb3f4"},
   {presentage: "67.02563075", hex: "0xe59ed963b4047eeac1aa59db3da8d7fafe2"},
+  {presentage: "67.04000000", hex: "0xe5a1cac083126e978d4fdf3b645a1cac082"},
   {presentage: "67.05284201", hex: "0xe5a46c0b0d71a5004c7875ffd8e022e24f8"},
   {presentage: "67.06657402", hex: "0xe5a73bfef887d565bc6133906a09cdcded6"},
   {presentage: "67.06892737", hex: "0xe5a7b761198f3703e7041f633674f5e50dc"},
